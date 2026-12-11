@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mod-packager"
+version = "0.1.0"
+description = "Check mod asset manifests and build reproducible, verifiable ZIP releases."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+mod-packager = "modpack.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["modpack*"]
